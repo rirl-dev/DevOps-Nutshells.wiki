@@ -6,7 +6,7 @@ https://github.com/EpicGames[Epic Games ]
 
 === Private Repositories
 Some forks of private repositories of interest.
-Cannot link to the https://github.com/rirl-devv[rirl.dev] organization (this one) because of GitHub limitations (free plan)
+Cannot link to the https://github.com/rirl-dev[rirl.dev] organization (this one) because of GitHub limitations (free plan)
 
 https://github.com/rirl/UnrealEngine [UnReal Engine (fork)]
 
