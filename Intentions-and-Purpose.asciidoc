@@ -1,5 +1,5 @@
 === Welcome to the DevOps-Nutshells Wiki
-The content on this site and contained in the associated repository in solely the output of the mind of its author: Richard R Landon.
+The content on this site and contained in the associated repository is solely the output of the mind of its author: Richard R Landon.
 
 NOTE: Everything in this repository is provided AS-IS and no promises are made about it in anyway whatsoever.
 
