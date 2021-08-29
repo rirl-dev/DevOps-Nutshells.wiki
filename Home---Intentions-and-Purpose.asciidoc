@@ -1,0 +1,12 @@
+=== Welcome to the DevOps-Nutshells Wiki
+The content on this site and contained in the associated repository in solely the output of the mind of its author: Richard R Landon.
+
+NOTE: Everything in this repository is provided AS-IS and no promises are made about it in anyway whatsoever.
+
+==== Purpose:
+This repository has content related to topics on DevOps, Continuous Integration, Continuous Delivery and Software Development.
+It discusses various topics of interest to its author and presents documents, designs, diagrams, and software pertinent to the topics of its interest.
+
+
+
+ 
